@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/tina/Downloads/**)",
+      "Bash(python3 -c \":*)"
+    ]
+  }
+}
